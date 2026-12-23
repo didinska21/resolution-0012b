@@ -19,3 +19,12 @@ cat /output/entry.txt   # or ./output/entry.txt on fallback
 ```
 
 No dependencies, no network, no randomness — the same output every run.
+
+## Design note
+
+The joke is a stopwatch: a noble resolution to be less petty in 2027
+collapses by 12:09 a.m. — nine minutes into the year — into the pettiest
+possible artifact, a spreadsheet ranking every Happy New Year text by
+arrival time. The specific timestamp and the spreadsheet do the work; no
+explanation is needed, and the whole collapse fits the 160-character gate,
+which `main.py` enforces with an assert at import time.
